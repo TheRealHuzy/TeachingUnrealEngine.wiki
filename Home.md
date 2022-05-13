@@ -1,0 +1,3 @@
+## Mini course description:
+In this small scale course I am trying to teach the basics of Unreal Engine as a powerful tool for creating games. I am no professional by any means but I do have a lot of interest in this field and have watched hundreds, maybe thousands of educational videos teaching myself on various aspects and ways to use the engine in achieving what I imagine. By the end of this mini course everyone who followed would create five little games of various type including side-scroller, top-down, shooter, racing and rolling game. This project was made in compliance with one of the courses I took at a faculty so unfortunately it had to be voiced in Croatian.
+
