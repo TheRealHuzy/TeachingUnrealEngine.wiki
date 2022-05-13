@@ -3,4 +3,4 @@ In this small scale course that is about 7 hours long I am trying to teach the b
 
 
 After a brief introduction and getting familiar with the workspace elements of Unreal Engine which is explained in the [first video](https://www.youtube.com/watch?v=HwAEQtfl_7Q&list=PLpC-WuF-K3WeeqWrzM8Qc5o_kXC_qe34f), a student is already working on their first game.
-[![Thumbnail](https://github.com/TheRealHuzy/TeachingUnrealEngine/blob/main/thumbnail2.png?raw=true)](https://www.youtube.com/watch?v=kXS3f9iYniM&list=PLpC-WuF-K3WeeqWrzM8Qc5o_kXC_qe34f)
+[![Thumbnail](https://github.com/TheRealHuzy/TeachingUnrealEngine/blob/main/thumbnail2.png?raw=true)](https://www.youtube.com/watch?v=kXS3f9iYniM&list=PLpC-WuF-K3WeeqWrzM8Qc5o_kXC_qe34f) [Click here](https://www.youtube.com/watch?v=kXS3f9iYniM&list=PLpC-WuF-K3WeeqWrzM8Qc5o_kXC_qe34f) or on the image below to go to the lesson.
