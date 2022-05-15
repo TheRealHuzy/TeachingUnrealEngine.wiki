@@ -10,3 +10,4 @@ After a brief introduction and getting familiar with the workspace elements of U
 
 * Entire YouTube playlist is available [HERE](https://youtube.com/playlist?list=PLpC-WuF-K3WeeqWrzM8Qc5o_kXC_qe34f)
 * You can download and try all finished projects [HERE](https://drive.google.com/drive/folders/1-c9IiK-ziWh8FecyeymzjE_PrJz2naU0?usp=sharing)
+* Other projects: [AgentSimulation](https://github.com/TheRealHuzy/AgentSimulation/wiki) & [VRGamePrototype](https://github.com/TheRealHuzy/VRGamePrototype/wiki)
